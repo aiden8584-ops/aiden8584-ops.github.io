@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "kr.pif.studyroom",
+        "sha256_cert_fingerprints": ["14:24:6E:8A:CD:B4:C9:F1:DA:2B:5A:99:15:E3:DA:A1:E1:6F:A1:22:28:BD:70:D3:D8:A6:88:07:A8:DD:B7:C2"]
+      }
+    }]

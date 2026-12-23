@@ -1,8 +1,11 @@
 [{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "kr.pif.studyroom",
-        "sha256_cert_fingerprints": ["14:24:6E:8A:CD:B4:C9:F1:DA:2B:5A:99:15:E3:DA:A1:E1:6F:A1:22:28:BD:70:D3:D8:A6:88:07:A8:DD:B7:C2"]
-      }
-    }]
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "kr.pif.studyroom",
+    "sha256_cert_fingerprints": [
+      "0B:8B:CD:17:A1:71:F2:12:51:03:B2:6D:AD:D9:92:B2:4A:8E:05:E0:0B:6C:A8:98:D0:04:3B:D5:E6:41:97:20",
+      "14:24:6E:8A:CD:B4:C9:F1:DA:2B:5A:99:15:E3:DA:A1:E1:6F:A1:22:28:BD:70:D3:D8:A6:88:07:A8:DD:B7:C2"
+    ]
+  }
+}]
